@@ -4,4 +4,4 @@ Welcome to the BuildTests wiki!
 
 [Go deeper](sub/sub)
 
-[changing page](V1page)
+[changing page](V2page)
