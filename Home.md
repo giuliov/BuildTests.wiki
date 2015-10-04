@@ -1,3 +1,3 @@
 Welcome to the BuildTests wiki!
 
-[Install](Install.md)
+[Install](Install)
